@@ -1,4 +1,4 @@
-import type { Message } from "@earendil-works/pi-ai";
+import type { AgentMessage } from "./agent-message";
 import type { FileOps } from "../types";
 import { normalize } from "./normalize";
 import { filterNoise } from "./filter-noise";
@@ -9,7 +9,7 @@ import { COMMAND_SEPARATOR, COMMANDS_PER_NAME } from "../extract/tracked-command
 import { selectRankedBriefBlocks, type BriefRankingOptions } from "./rank";
 
 export interface CompileInput {
-  messages: Message[];
+  messages: AgentMessage[];
   previousSummary?: string;
   fileOps?: FileOps;
   /**

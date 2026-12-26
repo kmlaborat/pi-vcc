@@ -1,11 +1,10 @@
-import type { SessionMessageEntry } from "@earendil-works/pi-coding-agent";
+import type { AgentMessage } from "./agent-message";
 import type { NormalizedBlock } from "../types";
+import { stripPiRoamSender } from "./agent-message";
 import { textOf } from "./content";
 import { nestedCallsOf } from "./nested-calls";
 import { sanitize } from "./sanitize";
 import { outcomesByCall } from "./tool-results";
-
-type AgentMessage = SessionMessageEntry["message"];
 
 const normalizeOne = (
   msg: AgentMessage,
@@ -15,7 +14,7 @@ const normalizeOne = (
 ): NormalizedBlock[] => {
   if (msg.role === "user") {
     const blocks: NormalizedBlock[] = [];
-    const text = sanitize(textOf(msg.content));
+    const text = stripPiRoamSender(sanitize(textOf(msg.content)));
     const injected = (msg as { injected?: boolean }).injected === true;
     if (text) blocks.push({ kind: "user", text, sourceIndex: msgIndex, ...(injected ? { injected } : {}) });
     if (msg.content && typeof msg.content !== "string") {
@@ -82,7 +81,7 @@ const normalizeOne = (
  * index space to map into).
  */
 export const normalize = (
-  messages: SessionMessageEntry["message"][],
+  messages: AgentMessage[],
   sourceIndices?: Array<number | undefined>,
 ): NormalizedBlock[] => {
   const outcomes = outcomesByCall(messages);

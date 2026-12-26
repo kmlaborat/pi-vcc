@@ -1,4 +1,4 @@
-import type { Message } from "@earendil-works/pi-ai";
+import type { AgentMessageContent } from "./agent-message";
 import { PATH_KEYS } from "./tool-args";
 
 export const clip = (text: string, max = 200): string => {
@@ -38,7 +38,7 @@ export const nonEmptyLines = (text: string): string[] =>
 export const firstLine = (text: string, max = 200): string =>
   clip(text.split("\n")[0] ?? "", max);
 
-export const textParts = (content: Message["content"]): string[] => {
+export const textParts = (content: AgentMessageContent): string[] => {
   if (!content) return [];
   if (typeof content === "string") return [content];
   return content
@@ -46,7 +46,7 @@ export const textParts = (content: Message["content"]): string[] => {
     .map((part) => part.text);
 };
 
-export const textOf = (content: Message["content"]): string =>
+export const textOf = (content: AgentMessageContent): string =>
   textParts(content).join("\n");
 
 /**

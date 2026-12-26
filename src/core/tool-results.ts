@@ -1,12 +1,9 @@
-import type { SessionMessageEntry } from "@earendil-works/pi-coding-agent";
-
-type AgentMessage = SessionMessageEntry["message"];
-type ToolResultMessage = Extract<AgentMessage, { role: "toolResult" }>;
+import type { AgentMessage, AgentToolResultMessage } from "./agent-message";
 
 export interface CallOutcome {
   isError: boolean;
   /** Absent for a call Pi never ran. */
-  message?: ToolResultMessage;
+  message?: AgentToolResultMessage;
 }
 
 /**
