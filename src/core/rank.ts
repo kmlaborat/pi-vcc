@@ -1,6 +1,6 @@
-import type { NormalizedBlock, FileOps } from "../types";
-import { extractPath } from "./tool-args";
-import { compileBrief, heredocCloseIndex } from "./brief";
+import type { NormalizedBlock, FileOps } from "../types.ts";
+import { extractPath } from "./tool-args.ts";
+import { compileBrief, heredocCloseIndex } from "./brief.ts";
 
 export interface BriefRankingOptions {
   /** Maximum normalized blocks used to build the brief transcript. */

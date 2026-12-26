@@ -1,4 +1,4 @@
-import type { SectionData } from "../sections";
+import type { SectionData } from "../sections.ts";
 
 const section = (title: string, items: string[]): string => {
   if (items.length === 0) return "";

@@ -1,5 +1,5 @@
-import type { AgentMessageContent } from "./agent-message";
-import { PATH_KEYS } from "./tool-args";
+import type { AgentMessageContent } from "./agent-message.ts";
+import { PATH_KEYS } from "./tool-args.ts";
 
 export const clip = (text: string, max = 200): string => {
   if (text.length <= max) return text;

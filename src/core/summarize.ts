@@ -1,12 +1,12 @@
-import type { AgentMessage } from "./agent-message";
-import type { FileOps } from "../types";
-import { normalize } from "./normalize";
-import { filterNoise } from "./filter-noise";
-import { buildSections } from "./build-sections";
-import { keepNewestUserMessages } from "../extract/user-messages";
-import { formatSummary, capBrief, capItems, stripCapMarker, BRIEF_MAX_LINES, FILES_PER_CATEGORY, RECALL_NOTE, wrapLongLines } from "./format";
-import { COMMAND_SEPARATOR, COMMANDS_PER_NAME } from "../extract/tracked-commands";
-import { selectRankedBriefBlocks, type BriefRankingOptions } from "./rank";
+import type { AgentMessage } from "./agent-message.ts";
+import type { FileOps } from "../types.ts";
+import { normalize } from "./normalize.ts";
+import { filterNoise } from "./filter-noise.ts";
+import { buildSections } from "./build-sections.ts";
+import { keepNewestUserMessages } from "../extract/user-messages.ts";
+import { formatSummary, capBrief, capItems, stripCapMarker, BRIEF_MAX_LINES, FILES_PER_CATEGORY, RECALL_NOTE, wrapLongLines } from "./format.ts";
+import { COMMAND_SEPARATOR, COMMANDS_PER_NAME } from "../extract/tracked-commands.ts";
+import { selectRankedBriefBlocks, type BriefRankingOptions } from "./rank.ts";
 
 export interface CompileInput {
   messages: AgentMessage[];

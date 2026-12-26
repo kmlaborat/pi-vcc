@@ -1,11 +1,11 @@
-import type { FileOps, NormalizedBlock } from "../types";
-import type { SectionData } from "../sections";
-import { extractFiles } from "../extract/files";
-import { extractUserMessages, keepNewestUserMessages } from "../extract/user-messages";
-import { extractCommits, formatCommits } from "../extract/commits";
-import { extractTrackedCommands, formatTrackedCommands } from "../extract/tracked-commands";
-import { buildBriefSections, stringifyBrief } from "./brief";
-import { FILES_PER_CATEGORY, capItems } from "./format";
+import type { FileOps, NormalizedBlock } from "../types.ts";
+import type { SectionData } from "../sections.ts";
+import { extractFiles } from "../extract/files.ts";
+import { extractUserMessages, keepNewestUserMessages } from "../extract/user-messages.ts";
+import { extractCommits, formatCommits } from "../extract/commits.ts";
+import { extractTrackedCommands, formatTrackedCommands } from "../extract/tracked-commands.ts";
+import { buildBriefSections, stringifyBrief } from "./brief.ts";
+import { FILES_PER_CATEGORY, capItems } from "./format.ts";
 
 export interface BuildSectionsInput {
   blocks: NormalizedBlock[];

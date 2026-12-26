@@ -1,4 +1,4 @@
-import type { AgentMessage, AgentToolResultMessage } from "./agent-message";
+import type { AgentMessage, AgentToolResultMessage } from "./agent-message.ts";
 
 export interface CallOutcome {
   isError: boolean;

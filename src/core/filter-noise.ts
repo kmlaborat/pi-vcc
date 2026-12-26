@@ -1,4 +1,4 @@
-import type { NormalizedBlock } from "../types";
+import type { NormalizedBlock } from "../types.ts";
 
 const NOISE_TOOLS = new Set([
   "TodoWrite", "TodoRead", "ToolSearch", "WebSearch",

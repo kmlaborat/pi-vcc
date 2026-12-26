@@ -1,6 +1,6 @@
-import type { NormalizedBlock } from "../types";
-import { inHeredocData } from "../core/brief";
-import { withNestedCalls } from "../core/nested-calls";
+import type { NormalizedBlock } from "../types.ts";
+import { inHeredocData } from "../core/brief.ts";
+import { withNestedCalls } from "../core/nested-calls.ts";
 
 interface CommitInfo {
   hash?: string;

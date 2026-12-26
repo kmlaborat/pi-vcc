@@ -1,7 +1,7 @@
-import type { NestedCall, NormalizedBlock } from "../types";
-import { clip } from "./content";
-import { extractPaths } from "./tool-args";
-import { collapseSkillText } from "./skill-collapse";
+import type { NestedCall, NormalizedBlock } from "../types.ts";
+import { clip } from "./content.ts";
+import { extractPaths } from "./tool-args.ts";
+import { collapseSkillText } from "./skill-collapse.ts";
 
 const TRUNCATE_USER = 256;
 const SEGMENT_CLOSING_ASSISTANT_HEAD_WORDS = 120;

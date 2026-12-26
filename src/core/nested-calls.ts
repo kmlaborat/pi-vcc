@@ -1,5 +1,5 @@
-import type { NestedCall, NormalizedBlock } from "../types";
-import { sanitize } from "./sanitize";
+import type { NestedCall, NormalizedBlock } from "../types.ts";
+import { sanitize } from "./sanitize.ts";
 
 /**
  * Tool calls a tool made while it ran, such as the calls of a codemode

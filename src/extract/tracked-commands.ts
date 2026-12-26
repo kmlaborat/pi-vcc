@@ -1,6 +1,6 @@
-import type { NormalizedBlock } from "../types";
-import { withNestedCalls } from "../core/nested-calls";
-import { capItems } from "../core/format";
+import type { NormalizedBlock } from "../types.ts";
+import { withNestedCalls } from "../core/nested-calls.ts";
+import { capItems } from "../core/format.ts";
 
 /** Maximum characters kept per captured entry (a truncated one-liner, not a
  * parsed structure -- deliberately shallow, see module docstring below). */

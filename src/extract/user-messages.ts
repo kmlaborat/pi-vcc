@@ -1,6 +1,6 @@
-import type { NormalizedBlock } from "../types";
-import { clip } from "../core/content";
-import { SKILL_BLOCK_RE } from "../core/skill-collapse";
+import type { NormalizedBlock } from "../types.ts";
+import { clip } from "../core/content.ts";
+import { SKILL_BLOCK_RE } from "../core/skill-collapse.ts";
 
 /** Each user message becomes one item, clipped to this many characters. */
 const USER_MESSAGE_CHARS = 300;

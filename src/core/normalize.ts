@@ -1,10 +1,10 @@
-import type { AgentMessage } from "./agent-message";
-import type { NormalizedBlock } from "../types";
-import { stripPiRoamSender } from "./agent-message";
-import { textOf } from "./content";
-import { nestedCallsOf } from "./nested-calls";
-import { sanitize } from "./sanitize";
-import { outcomesByCall } from "./tool-results";
+import type { AgentMessage } from "./agent-message.ts";
+import type { NormalizedBlock } from "../types.ts";
+import { stripPiRoamSender } from "./agent-message.ts";
+import { textOf } from "./content.ts";
+import { nestedCallsOf } from "./nested-calls.ts";
+import { sanitize } from "./sanitize.ts";
+import { outcomesByCall } from "./tool-results.ts";
 
 const normalizeOne = (
   msg: AgentMessage,

@@ -1,6 +1,6 @@
-import type { FileOps, NormalizedBlock } from "../types";
-import { extractPaths } from "../core/tool-args";
-import { withNestedCalls } from "../core/nested-calls";
+import type { FileOps, NormalizedBlock } from "../types.ts";
+import { extractPaths } from "../core/tool-args.ts";
+import { withNestedCalls } from "../core/nested-calls.ts";
 
 interface FileActivity {
   read: Set<string>;
